@@ -1,0 +1,33 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local environment variables and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Test and tool caches
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Generated model artifacts
+models/*
+!models/.gitkeep
+
+# Local incident database
+database/*.db
+database/*.db-*
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
